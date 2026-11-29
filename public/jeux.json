@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-11-28T13:07:36Z",
+    "updatedAt": "2026-11-29T13:28:12Z",
     "games": [
       {
         "id": "933110",
@@ -340,6 +340,21 @@
           "Coopération",
           "MMO",
           "Multijoueur"
+        ]
+      },
+      {
+        "id": "3809440",
+        "title": "Cheese Rolling",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Casual",
+          "Free-to-play",
+          "Indépendant"
+        ],
+        "modes": [
+          "Multijoueur",
+          "Solo"
         ]
       },
       {
@@ -1593,6 +1608,7 @@
           "Stratégie"
         ],
         "modes": [
+          "Coopération",
           "Multijoueur",
           "Solo"
         ]
@@ -2088,11 +2104,25 @@
         "modes": [
           "Solo"
         ]
+      },
+      {
+        "id": "5185890",
+        "title": "Zombies Aren't Real",
+        "kind": "game",
+        "genres": [
+          "Accès anticipé",
+          "Stratégie"
+        ],
+        "modes": [
+          "Coopération",
+          "Multijoueur",
+          "Solo"
+        ]
       }
     ]
   },
   "epic": {
-    "updatedAt": "2026-11-28T13:07:36Z",
+    "updatedAt": "2026-11-29T13:28:12Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
