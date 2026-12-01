@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-11-30T15:35:18Z",
+    "updatedAt": "2026-12-01T22:44:53Z",
     "games": [
       {
         "id": "933110",
@@ -1724,6 +1724,20 @@
         ]
       },
       {
+        "id": "3678970",
+        "title": "TBH: Task Bar Hero",
+        "kind": "game",
+        "genres": [
+          "Casual",
+          "Free-to-play",
+          "Indépendant",
+          "RPG"
+        ],
+        "modes": [
+          "Solo"
+        ]
+      },
+      {
         "id": "1903510",
         "title": "Technicity: Prologue",
         "kind": "game",
@@ -2122,7 +2136,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-11-30T15:35:18Z",
+    "updatedAt": "2026-12-01T22:44:53Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
