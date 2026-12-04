@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-03T03:54:13Z",
+    "updatedAt": "2026-12-04T05:17:22Z",
     "games": [
       {
         "id": "933110",
@@ -2136,7 +2136,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-03T03:54:13Z",
+    "updatedAt": "2026-12-04T05:17:22Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -2302,7 +2302,7 @@
           "Stratégie"
         ],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/spt-assets/a0e5531492cd4473955fe0f0c61fd477/auto-chess-1aj3e.jpg"
+        "image": "https://cdn1.epicgames.com/spt-assets/a0e5531492cd4473955fe0f0c61fd477/auto-chess-onh4v.jpg"
       },
       {
         "id": "069a60f6b0514a5fbe81b38957c1ddfd",
