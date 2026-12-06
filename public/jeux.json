@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-05T13:26:09Z",
+    "updatedAt": "2026-12-06T13:36:31Z",
     "games": [
       {
         "id": "933110",
@@ -2136,7 +2136,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-05T13:26:09Z",
+    "updatedAt": "2026-12-06T13:36:31Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -3002,7 +3002,7 @@
         "kind": "game",
         "genres": [],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/item/fn/FNBR_43-00_MSEE_KeyArt_FN_EGS_Mobile_FeatArt_800x800_800x800-23c7b0e73e9f440289b4d8e67cfc0780"
+        "image": "https://cdn1.epicgames.com/item/fn/FNBR_44-00_C8S1_KeyArt_FN_EGS_Mobile_FeatArt_800x800_800x800-adbe42598c1c41839af936074dcdbb4f"
       },
       {
         "id": "b2e00fc16632475782a7730d1bd7cb60",
