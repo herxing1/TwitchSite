@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-08T15:35:05Z",
+    "updatedAt": "2026-12-09T17:58:19Z",
     "games": [
       {
         "id": "933110",
@@ -2136,7 +2136,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-08T15:35:05Z",
+    "updatedAt": "2026-12-09T17:58:19Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -4952,7 +4952,7 @@
           "RPG"
         ],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/spt-assets/9cd9aa0477474023a6cdf18823e481c6/warframe-at3za.jpg"
+        "image": "https://cdn1.epicgames.com/spt-assets/9cd9aa0477474023a6cdf18823e481c6/warframe-17vay.jpg"
       },
       {
         "id": "dd95e8c01b4b456f8ecbf18376a49c94",
