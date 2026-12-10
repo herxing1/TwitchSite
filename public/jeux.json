@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-09T17:58:19Z",
+    "updatedAt": "2026-12-10T19:47:11Z",
     "games": [
       {
         "id": "933110",
@@ -2136,7 +2136,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-09T17:58:19Z",
+    "updatedAt": "2026-12-10T19:47:11Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -2366,11 +2366,14 @@
       },
       {
         "id": "b22ce34b4ce0408c97a888554447479b",
-        "title": "BioShock 2 Remastered",
+        "title": "BioShock 2: Legacy Edition",
         "kind": "game",
-        "genres": [],
+        "genres": [
+          "Action",
+          "RPG"
+        ],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/item/304724b675974566b1d7e23af80a1f52/bioshock2-remastered-wide_2560x1440-ae26b684679e5daec480292eade90c5c"
+        "image": "https://cdn1.epicgames.com/item/304724b675974566b1d7e23af80a1f52/EGS_BioShock2LegacyEdition_BlindSquirrelGames_S1_2560x1440-7056a073633542fcbe359b8fee305c52"
       },
       {
         "id": "f9d6f0530ea140909f8e8a997a7532d7",
@@ -2382,11 +2385,14 @@
       },
       {
         "id": "bc2c95c6ff564a16b26644f1d3ac3c55",
-        "title": "BioShock Remastered",
+        "title": "BioShock: Legacy Edition",
         "kind": "game",
-        "genres": [],
+        "genres": [
+          "Action",
+          "RPG"
+        ],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/item/e9e3ee13329f434f94105e6ec63435e0/EGS_BioShockRemastered_MassMediaGames_S1_2560x1440-cb7067c24252c5602497ab42fc488eed"
+        "image": "https://cdn1.epicgames.com/item/e9e3ee13329f434f94105e6ec63435e0/EGS_BioShockLegacyEdition_BlindSquirrelGames_S1_2560x1440-5abe86ba62cf4b65862a9462f51a4beb"
       },
       {
         "id": "a21fd90517bf428eb7c995a8c3261722",
