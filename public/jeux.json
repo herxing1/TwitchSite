@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-10T19:47:11Z",
+    "updatedAt": "2026-12-11T20:58:46Z",
     "games": [
       {
         "id": "933110",
@@ -2136,7 +2136,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-10T19:47:11Z",
+    "updatedAt": "2026-12-11T20:58:46Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -2377,11 +2377,13 @@
       },
       {
         "id": "f9d6f0530ea140909f8e8a997a7532d7",
-        "title": "BioShock Infinite: Complete Edition",
+        "title": "BioShock Infinite: Legacy Edition",
         "kind": "game",
-        "genres": [],
+        "genres": [
+          "Action"
+        ],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/item/df2da503f2074f078f8090da3c27ec47/EGS_BioShockInfiniteCompleteEdition_MassMediaGames_S1_2560x1440-bf29199cfe7a76f62965f582571024f6_2560x1440-bf29199cfe7a76f62965f582571024f6"
+        "image": "https://cdn1.epicgames.com/item/df2da503f2074f078f8090da3c27ec47/BIO-BILE-METADATA-NA-PRODUCT_OFFER_LANDSCAPE_IMAGE-STATIC-ENUS-NO_RATING-EPIC-2560x1440-FINAL_2560x1440-2ee4bcda03304fa09461ffdab71cc0f5"
       },
       {
         "id": "bc2c95c6ff564a16b26644f1d3ac3c55",
