@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-14T21:00:03Z",
+    "updatedAt": "2026-12-16T00:27:19Z",
     "games": [
       {
         "id": "933110",
@@ -1292,6 +1292,24 @@
         ]
       },
       {
+        "id": "2694490",
+        "title": "Path of Exile 2",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Course",
+          "Free-to-play",
+          "RPG"
+        ],
+        "modes": [
+          "Coopération",
+          "MMO",
+          "Multijoueur",
+          "Solo"
+        ]
+      },
+      {
         "id": "792220",
         "title": "Paunch",
         "kind": "game",
@@ -2136,7 +2154,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-14T21:00:03Z",
+    "updatedAt": "2026-12-16T00:27:19Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -4309,6 +4327,14 @@
         "kind": "unknown",
         "genres": [],
         "modes": []
+      },
+      {
+        "id": "f9b5d1f1a85e4a63acd3a4471cafed29",
+        "title": "SKULL AND BONES™",
+        "kind": "game",
+        "genres": [],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/item/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-24cd405c01dd4f72b21bcb7f87bd236a"
       },
       {
         "id": "d8a4c98b5020483881eb7f0c3fc4cea3",
