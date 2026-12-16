@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-16T00:27:19Z",
+    "updatedAt": "2026-12-16T15:26:54Z",
     "games": [
       {
         "id": "933110",
@@ -2154,7 +2154,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-16T00:27:19Z",
+    "updatedAt": "2026-12-16T15:26:54Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -2497,6 +2497,18 @@
         "image": "https://cdn1.epicgames.com/item/615659ff36244d258ef6c6a827e32c5d/EGS_BrothersATaleofTwoSons_StarbreezeStudiosAB_S1_2560x1440-a1455bfc980acece23a9fc9824a94e17_2560x1440-a1455bfc980acece23a9fc9824a94e17"
       },
       {
+        "id": "d1e2e8c459f94ccfae5cb39df640d392",
+        "title": "Bunnyhop",
+        "kind": "game",
+        "genres": [
+          "Aventure",
+          "Casual",
+          "Indépendant"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/e28462dbf32e4750b6e0682e49435c2c/bunnyhop-hf62c.jpg"
+      },
+      {
         "id": "8032b75cf0914afa87c78d6914adc165",
         "title": "Car Mechanic Simulator 2018",
         "kind": "game",
@@ -2618,6 +2630,14 @@
         ],
         "modes": [],
         "image": "https://cdn1.epicgames.com/c660f57e1a164930a7196f1fd27ae45a/item/EGS_SequeltotheHalloweenadventurefromDoubleFine_DoubleFine_G1C_00-1920x1080-18c7498869f8989a44fdccdc27fd07a4.jpg"
+      },
+      {
+        "id": "b5f7478957e040278666a5ad6034412a",
+        "title": "Courier of the Dead",
+        "kind": "game",
+        "genres": [],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/d7fd6e5b2a3d47afb250e5ae7028105e/courier-of-the-dead-uzppx.png"
       },
       {
         "id": "e7d92786abe54fae9319c1ddb94ae271",
@@ -4068,7 +4088,7 @@
         "kind": "game",
         "genres": [],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/item/9773aa1aa54f4f7b80e44bef04986cea/Rocket_Wide_2560x1440-b102a5ee64c64a9199673ad09fae6e42"
+        "image": "https://cdn1.epicgames.com/item/9773aa1aa54f4f7b80e44bef04986cea/EGS_RocketLeague_PsyonixLLC_S1_2560x1440-beb2e9d647e04328bde12484794afeb7"
       },
       {
         "id": "Pewee",
@@ -5047,6 +5067,14 @@
         "genres": [],
         "modes": [],
         "image": "https://cdn1.epicgames.com/spt-assets/e488839155be4d05bb14f6e05129daef/wonder-boy-the-dragons-trap-offer-ff7to.jpg"
+      },
+      {
+        "id": "d88a727cb443410bb338ed2945a201f8",
+        "title": "Wondering Heart",
+        "kind": "game",
+        "genres": [],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/4b4d027289464943a73640029c3a2423/wondering-heart-1f1ch.jpg"
       },
       {
         "id": "Wombat",
