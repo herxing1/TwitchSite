@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-16T15:26:54Z",
+    "updatedAt": "2026-12-17T11:00:07Z",
     "games": [
       {
         "id": "933110",
@@ -2154,7 +2154,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-16T15:26:54Z",
+    "updatedAt": "2026-12-17T11:00:07Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -3048,7 +3048,7 @@
         "kind": "game",
         "genres": [],
         "modes": [],
-        "image": "https://cdn1.epicgames.com/item/fn/FNBR_44-00_C8S1_KeyArt_FN_EGS_Mobile_FeatArt_800x800_800x800-adbe42598c1c41839af936074dcdbb4f"
+        "image": "https://cdn1.epicgames.com/item/fn/FNBR_0308_Winterfest_2026_FN_EGS_Mobile_FeatArt_800x800_800x800-e20f1d3cffb343e2979917671f0227c6"
       },
       {
         "id": "b2e00fc16632475782a7730d1bd7cb60",
