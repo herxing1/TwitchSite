@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-18T10:37:00Z",
+    "updatedAt": "2026-12-19T10:06:28Z",
     "games": [
       {
         "id": "933110",
@@ -2154,7 +2154,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-18T10:37:00Z",
+    "updatedAt": "2026-12-19T10:06:28Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -3731,6 +3731,28 @@
         ],
         "modes": [],
         "image": "https://cdn1.epicgames.com/cobra/item/MyTimeAtPortia_SecondaryPromo-1032x580-910e41e751b04e8114c1826a5e98c3bc.png"
+      },
+      {
+        "id": "674b8fb570594e5db2f986a4fddc4de9",
+        "title": "My Time at Sandrock",
+        "kind": "game",
+        "genres": [
+          "Aventure",
+          "Casual",
+          "Indépendant",
+          "RPG",
+          "Simulation"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/item/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
+      },
+      {
+        "id": "47cc2a272ccf40d2b2bc651a1eefa9cc",
+        "title": "My Time at Sandrock Multiplayer",
+        "kind": "game",
+        "genres": [],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/item/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-e1ea1087d23f6bf759e6f0234c35343b"
       },
       {
         "id": "a26f991a5e6c4e9c9572fc200cbea47f",
