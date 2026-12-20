@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-19T10:06:28Z",
+    "updatedAt": "2026-12-20T10:12:05Z",
     "games": [
       {
         "id": "933110",
@@ -1571,6 +1571,20 @@
         ]
       },
       {
+        "id": "433340",
+        "title": "Slime Rancher",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Indépendant",
+          "Simulation"
+        ],
+        "modes": [
+          "Solo"
+        ]
+      },
+      {
         "id": "1326470",
         "title": "Sons Of The Forest",
         "kind": "game",
@@ -1942,6 +1956,21 @@
         ]
       },
       {
+        "id": "5711280",
+        "title": "Vampire Party",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Casual"
+        ],
+        "modes": [
+          "Coopération",
+          "Multijoueur",
+          "Solo",
+          "Écran partagé"
+        ]
+      },
+      {
         "id": "438100",
         "title": "VRChat",
         "kind": "game",
@@ -2154,7 +2183,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-19T10:06:28Z",
+    "updatedAt": "2026-12-20T10:12:05Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
