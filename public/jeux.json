@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-20T10:12:05Z",
+    "updatedAt": "2026-12-21T11:55:03Z",
     "games": [
       {
         "id": "933110",
@@ -2183,7 +2183,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-20T10:12:05Z",
+    "updatedAt": "2026-12-21T11:55:03Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -2898,7 +2898,7 @@
         "modes": []
       },
       {
-        "id": "9cd95454d2504b5c9c51a4e6c56ed61b",
+        "id": "d3b5cd884d7341a78283ffc06657e382",
         "title": "Dynamic Katana Sword Combat Animations Format Audience",
         "kind": "unknown",
         "genres": [],
