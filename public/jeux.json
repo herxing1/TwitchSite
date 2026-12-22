@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-21T11:55:03Z",
+    "updatedAt": "2026-12-22T11:42:33Z",
     "games": [
       {
         "id": "933110",
@@ -2183,7 +2183,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-21T11:55:03Z",
+    "updatedAt": "2026-12-22T11:42:33Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -2809,6 +2809,14 @@
         "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEMONSTILT_WIZNWAR_S1_2560x1440_2560x1440-bfaff7f0ea54f6b901b95154e4cc20ab"
       },
       {
+        "id": "c6070a6bbccd4a489cdef31cbeb1f6c6",
+        "title": "Demonic Mahjong",
+        "kind": "game",
+        "genres": [],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-1biwd.png"
+      },
+      {
         "id": "592c359fb0e0413fb46dee2d24448eb4",
         "title": "Destiny 2",
         "kind": "game",
@@ -3209,6 +3217,14 @@
         "kind": "unknown",
         "genres": [],
         "modes": []
+      },
+      {
+        "id": "d60897483b5d47d39d9b90143feaa17b",
+        "title": "Graveyard Keeper",
+        "kind": "game",
+        "genres": [],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-m6vfq.png"
       },
       {
         "id": "fab83c3bf3d449718e042d44369e7fb6",
