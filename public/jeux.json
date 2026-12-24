@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-23T11:33:50Z",
+    "updatedAt": "2026-12-24T11:36:42Z",
     "games": [
       {
         "id": "933110",
@@ -2183,7 +2183,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-23T11:33:50Z",
+    "updatedAt": "2026-12-24T11:36:42Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -3100,6 +3100,18 @@
         "genres": [],
         "modes": [],
         "image": "https://cdn1.epicgames.com/item/fn/FNBR_0308_Winterfest_2026_FN_EGS_Mobile_FeatArt_800x800_800x800-e20f1d3cffb343e2979917671f0227c6"
+      },
+      {
+        "id": "ea0afb218ebf460b9916422014a09388",
+        "title": "Fortune Seller",
+        "kind": "game",
+        "genres": [
+          "Casual",
+          "Indépendant",
+          "Stratégie"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-igqmt.jpg"
       },
       {
         "id": "b2e00fc16632475782a7730d1bd7cb60",
