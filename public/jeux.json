@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-25T11:36:23Z",
+    "updatedAt": "2026-12-26T11:01:25Z",
     "games": [
       {
         "id": "933110",
@@ -2183,7 +2183,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-25T11:36:23Z",
+    "updatedAt": "2026-12-26T11:01:25Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -4804,6 +4804,17 @@
         "image": "https://cdn1.epicgames.com/item/dc61166eea95474e912953b163791d42/EGS_TheOuterWorldsSpacersChoiceEdition_ObsidianEntertainment_S1_2560x1440-dd9211a8277a2392a9dd5b108858ba33"
       },
       {
+        "id": "4a1986ec7f7c4ca89cd938428d3fa4cd",
+        "title": "The Seven Enchantments",
+        "kind": "game",
+        "genres": [
+          "Aventure",
+          "Indépendant"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/c23df622f73f46e1bbb20bd5e9bfe734/the-seven-enchantments-3bwc5.png"
+      },
+      {
         "id": "7b8fb449c8d3404ba7eda9cd4da1401b",
         "title": "The Spectrum Retreat",
         "kind": "game",
@@ -4910,6 +4921,18 @@
         ],
         "modes": [],
         "image": "https://cdn1.epicgames.com/spt-assets/428b51d4cd29482889841fa188b362b4/toejam-and-earl-back-in-the-groove-offer-kdma7.png"
+      },
+      {
+        "id": "a2ffb8fba4894fc8b4ce37db61c96e96",
+        "title": "Together After Dark",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Casual"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/42a9aa9f7d7f40d1a0c1aa5c69565757/together-after-dark-1kn6v.png"
       },
       {
         "id": "d6264d56f5ba434e91d4b0a0b056c83a",
