@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-26T11:01:25Z",
+    "updatedAt": "2026-12-27T11:12:39Z",
     "games": [
       {
         "id": "933110",
@@ -2117,6 +2117,23 @@
         ]
       },
       {
+        "id": "2948190",
+        "title": "World of Sea Battle",
+        "kind": "game",
+        "genres": [
+          "Accès anticipé",
+          "Action",
+          "Course",
+          "Free-to-play",
+          "RPG"
+        ],
+        "modes": [
+          "Coopération",
+          "MMO",
+          "Multijoueur"
+        ]
+      },
+      {
         "id": "552990",
         "title": "World of Warships",
         "kind": "game",
@@ -2183,7 +2200,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-26T11:01:25Z",
+    "updatedAt": "2026-12-27T11:12:39Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
