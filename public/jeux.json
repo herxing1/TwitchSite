@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2026-12-29T12:41:17Z",
+    "updatedAt": "2026-12-30T11:56:51Z",
     "games": [
       {
         "id": "933110",
@@ -1504,6 +1504,7 @@
           "Stratégie"
         ],
         "modes": [
+          "Coopération",
           "Multijoueur",
           "Solo"
         ]
@@ -2144,8 +2145,10 @@
         "kind": "game",
         "genres": [
           "Action",
+          "Casual",
           "Course",
           "Free-to-play",
+          "RPG",
           "Simulation",
           "Stratégie"
         ],
@@ -2205,7 +2208,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2026-12-29T12:41:17Z",
+    "updatedAt": "2026-12-30T11:56:51Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -4872,6 +4875,19 @@
         ],
         "modes": [],
         "image": "https://cdn1.epicgames.com/spt-assets/8de621e8d91b473f892472024035dc22/the-stone-of-madness-11a59.jpg"
+      },
+      {
+        "id": "3b8ff154327f4dd99e4d25dd11715f7a",
+        "title": "The Survivalists",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Casual",
+          "Indépendant"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-62yoc.png"
       },
       {
         "id": "9447b19ffb6a47e1a654b75178779a28",
