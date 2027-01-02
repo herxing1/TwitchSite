@@ -1,7 +1,7 @@
 {
   "version": 1,
   "steam": {
-    "updatedAt": "2027-01-01T12:53:46Z",
+    "updatedAt": "2027-01-02T11:33:36Z",
     "games": [
       {
         "id": "933110",
@@ -2208,7 +2208,7 @@
     ]
   },
   "epic": {
-    "updatedAt": "2027-01-01T12:53:46Z",
+    "updatedAt": "2027-01-02T11:33:36Z",
     "games": [
       {
         "id": "4656facc740742a39e265b026e13d075",
@@ -4026,6 +4026,18 @@
         ],
         "modes": [],
         "image": "https://cdn1.epicgames.com/spt-assets/14eb3477a6084940b49de5aa73c60f98/payday-2-t9o58.jpg"
+      },
+      {
+        "id": "00afc6ee6c3b4f78a72b4d4472fef355",
+        "title": "PAYDAY 3",
+        "kind": "game",
+        "genres": [
+          "Action",
+          "Aventure",
+          "RPG"
+        ],
+        "modes": [],
+        "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-1jy6r.jpg"
       },
       {
         "id": "ab277c0995e945d2b2c50c46883627f1",
